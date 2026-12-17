@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="SmartCG — Smart Creative Group" width="220">
+  <img src="assets/logo.svg" alt="SmartCG — Smart Creative Group" width="320">
 </p>
 
 # SmartCG — Smart Creative Group
